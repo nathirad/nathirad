@@ -235,7 +235,8 @@ Applied technical skills to solve diverse real-world problems and accelerated pr
 - Cira Core Camp #3 2024
 - AMI Hackathon KMITL #3 — 4th Place
 - LLM Continued Pretraining and Finetuning by NECTEC — Participated
-- AI Engineering Skills & Hackathon for Employment 2026 by AIAT x Microsoft — In Progress
+- AI Engineering Skills & Hackathon for Employment 2026 by AIAT x Microsoft — Final List 12 Teams : 4th place Honorable Mention
+- BDI Open Hackathon - in progess 
 
 <br/>
 
