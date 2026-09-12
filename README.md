@@ -104,7 +104,7 @@ I am a Computer Science student at King Mongkut's Institute of Technology Ladkra
 
 ## `04 // EXPERIENCE` 💼
 
-### Super AI Engineer Season 6 — Participant
+### Super AI Engineer Season 6 — Participant · March–April 2026
 
 Completed intensive training and mini-hackathon work in data preparation, machine learning, LLMs, RAG, AI engineering workflows, and applied problem solving.
 
@@ -119,6 +119,34 @@ Guided students in building robotics projects with 3D-printed structures, electr
 - **4th Place** — CARC Drone Competition 2025
 - **4th Place** — AMI Hackathon KMITL #3
 - **19th Place** — The 4th Kibo Robot Programming Challenge, JAXA
+
+<details>
+  <summary><b>📚 More competitions, challenges & technical training</b></summary>
+  <br/>
+
+  <b>Super AI Engineer Season 6 — Applied Challenges</b>
+
+  - Open Thai Data: Data Storytelling Hackathon — online practice
+  - OCR Election Document Challenge 2026 — online practice
+  - Fahmai RAG Challenge — online practice
+  - Word Segmentation Challenge — Natural Language Processing
+  - Heart Disease Prediction — Machine Learning
+  - Sleep Stage Classification — Machine Learning
+  - House Recognition — Image Processing
+  - Five Domains Mini Hackathon — applied AI problem solving
+
+  <b>Hackathons & Engineering Programs</b>
+
+  - KBTG × Samsung Hackathon — project proposal
+  - Cyber Warrior Hackathon, KMUTT — project proposal
+  - Bangmod Hackathon, KMUTT — participant
+  - AI Thailand Hackathon, Chulalongkorn University — participant
+  - Yes Talent Gen AI Hackathon, Mitr Phol Group — 38th Kaggle placement and technical interview
+  - Cira Core Camp #3 — Global Technology Club KMITL, 2024
+  - LLM Continued Pretraining and Fine-tuning — NECTEC
+
+  These entries are grouped here to preserve the learning history without competing with the strongest results above.
+</details>
 
 ## `06 // TOOLBOX` 🧰
 
@@ -139,9 +167,14 @@ Guided students in building robotics projects with 3D-printed structures, electr
     <td>Model experiments, evaluation, classical ML, anomaly detection, image processing, and object detection.</td>
   </tr>
   <tr>
-    <td align="center">🤗 🦜 🔎<br/><b>LLM & RAG</b></td>
-    <td>Hugging Face · LangChain · LangGraph · LlamaIndex · RAG · Ollama · vLLM</td>
-    <td>Prompt pipelines, retrieval, embeddings, tool-using workflows, grounded answers, and local model experiments.</td>
+    <td align="center">
+      <img src="./github-profile-assets/ollama.png" height="42" alt="Ollama"/>
+      <img src="./github-profile-assets/hugging-face.png" height="42" alt="Hugging Face"/>
+      <img src="./github-profile-assets/msty.png" height="42" alt="Msty"/><br/>
+      <b>LLM & RAG</b>
+    </td>
+    <td>Hugging Face · Ollama · Msty · LangChain · LangGraph · LlamaIndex · RAG · vLLM</td>
+    <td>Model and dataset workflows, prompt pipelines, retrieval, embeddings, tool-using agents, grounded answers, and local-model workspaces.</td>
   </tr>
   <tr>
     <td align="center"><img src="https://skillicons.dev/icons?i=fastapi,nodejs,nextjs,react" alt="FastAPI, Node.js, Next.js and React"/><br/><b>Applications</b></td>
@@ -149,7 +182,11 @@ Guided students in building robotics projects with 3D-printed structures, electr
     <td>AI APIs, operator dashboards, interactive prototypes, and end-to-end product demonstrations.</td>
   </tr>
   <tr>
-    <td align="center"><img src="https://skillicons.dev/icons?i=postgres,mongodb,redis" alt="PostgreSQL, MongoDB and Redis"/><br/><b>Data</b></td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis" height="42" alt="PostgreSQL, MongoDB and Redis"/>
+      <img src="./github-profile-assets/supabase.png" height="42" alt="Supabase"/><br/>
+      <b>Data</b>
+    </td>
     <td>PostgreSQL · PostGIS · pgvector · MongoDB · Redis · Supabase</td>
     <td>Relational and geospatial models, vector retrieval, application storage, caching, and operational state.</td>
   </tr>
@@ -159,6 +196,17 @@ Guided students in building robotics projects with 3D-printed structures, electr
     <td>Containerized development, prototype deployment, and ongoing cloud-AI deployment practice.</td>
   </tr>
 </table>
+
+<details>
+  <summary><b>🔬 Additional methods and tools I have worked with</b></summary>
+  <br/>
+
+  - **Data & ML:** data cleaning, preprocessing, feature engineering, data storytelling, time-series forecasting, hyperparameter tuning, and model evaluation
+  - **Model libraries:** AutoGluon, XGBoost, CatBoost, and LightGBM
+  - **LLM adaptation:** continued pretraining, supervised fine-tuning, LoRA, QLoRA, tokenization, and multimodal AI
+  - **Vision & NLP:** OCR, image processing, Vision-Language Models, semantic retrieval, and Thai-language workflows
+  - **Agent frameworks:** LangGraph, LlamaIndex, and CrewAI experiments
+</details>
 
 ## `07 // EDUCATION_AND_FOCUS` 🎓
 
