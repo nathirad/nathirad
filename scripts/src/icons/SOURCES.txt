@@ -1,0 +1,52 @@
+Logos are trademarks of their owners, used to name the tools.
+dv-*: devicon (MIT) https://github.com/devicons/devicon
+si-*: Simple Icons (CC0) https://github.com/simple-icons/simple-icons
+lh-*: LobeHub Icons (MIT) https://github.com/lobehub/lobe-icons
+
+python: dv-python
+javascript: dv-javascript
+typescript: dv-typescript
+html5: dv-html5
+css3: dv-css3
+cplusplus: dv-cplusplus
+pytorch: dv-pytorch
+tensorflow: dv-tensorflow
+scikitlearn: dv-scikitlearn
+jupyter: dv-jupyter
+kaggle: si-kaggle
+huggingface: lh-huggingface-color
+langchain: si-langchain
+langgraph: si-langgraph
+llamaindex: lh-llamaindex-color
+vllm: lh-vllm-color
+ollama: lh-ollama
+unsloth: lh-unsloth-color
+openai: lh-openai
+gemini: lh-gemini-color
+qwen: lh-qwen-color
+elevenlabs: lh-elevenlabs
+opencv: dv-opencv
+ultralytics: si-ultralytics
+mediapipe: si-mediapipe
+fastapi: dv-fastapi
+nodejs: dv-nodejs
+react: dv-react
+nextjs: si-nextdotjs
+vite: dv-vitejs
+postgresql: dv-postgresql
+mongodb: dv-mongodb
+supabase: dv-supabase
+neo4j: si-neo4j
+aws: lh-aws-color
+azure: lh-azure-color
+googlecloud: dv-googlecloud
+vercel: si-vercel
+cloudflare: dv-cloudflare
+docker: dv-docker
+github: si-github
+microsoft: lh-microsoft-color
+google: lh-google-color
+shopee: si-shopee
+linkedin: dv-linkedin
+instagram: si-instagram
+gmail: si-gmail
