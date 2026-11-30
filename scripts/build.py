@@ -29,15 +29,15 @@ HIGHLIGHTS = [  # event, result, tier (colour, see TIER)
 ABOUT_HEADING = "Hey, I'm Natchapon."
 ABOUT = ("I'm a **Computer Science** student at **KMITL** who builds **end-to-end AI solutions**, from data and "
          "models to the API, the interface and deployment. My work spans [[machine learning]], [[computer vision]] "
-         "and [[agentic AI]], and along the way I've worked with many [[foundation and open-weight models]], "
-         "fine-tuning and running them locally when a project needs it.")
+         "and [[agentic AI]], and along the way I've worked with many [[foundation and open-weight models]], from "
+         "LLMs and VLMs to TTS and ASR, fine-tuning and running them locally when a project needs it.")
 PILLARS = [  # what I work on: title, description, color (2 x 2 on desktop)
-    ("LLMs & Open-Weight Models", "Many foundation LLMs and VLMs: LoRA / QLoRA fine-tuning, quantization and "
-     "local serving with vLLM, Ollama and MLX", CYAN),
+    ("Foundation & Open-Weight Models", "LLMs, VLMs, TTS and ASR models. Pre- and post-training, LoRA / QLoRA "
+     "fine-tuning, quantization and local serving with vLLM, Ollama and MLX", CYAN),
     ("Machine Learning", "Tabular ML and time-series forecasting: data cleaning, feature engineering, evaluation "
      "and tuning with XGBoost, LightGBM, CatBoost and AutoGluon", AMBER),
-    ("Agentic AI & RAG", "Hybrid retrieval with rerankers, multi-agent workflows, MCP tools and human approval "
-     "gates", EMERALD),
+    ("Agentic AI & RAG", "Hybrid retrieval with rerankers, multi-agent workflows, MCP tools, guardrails and "
+     "human approval gates", EMERALD),
     ("Computer Vision", "Detection, segmentation, depth estimation and medical imaging, from YOLO to VLMs", VIOLET),
 ]
 NOW = [
@@ -123,7 +123,8 @@ STACK = [  # icon names from scripts/src/icons, or "#Text" for a tool without a 
     ("Vision", ["opencv", "ultralytics", "mediapipe", "#SAM", "#Depth Anything", "#Typhoon OCR", "#VLMs"]),
     ("Web & Backend", ["fastapi", "nodejs", "react", "nextjs", "vite"]),
     ("Databases", ["postgresql", "mongodb", "supabase", "neo4j"]),
-    ("Cloud & Tools", ["aws", "azure", "googlecloud", "vercel", "cloudflare", "docker", "github", "gitlab"]),
+    ("Cloud & Tools", ["aws", "azure", "googlecloud", "vercel", "cloudflare", "docker", "github", "gitlab",
+                       "elevenlabs"]),
 ]
 
 NAMES = {  # display names for the icon files, used in the README alt text
