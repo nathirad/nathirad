@@ -53,3 +53,7 @@ gmail: si-gmail
 gitlab: dv-gitlab
 bdi: official mark from bdi.or.th, background removed and navy recoloured for the dark theme
 sql: generic database glyph drawn for this repo
+gemma: lh-gemma-color
+baai: lh-baai
+bytedance: lh-bytedance-color
+meta: lh-meta-color
