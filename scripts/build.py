@@ -27,24 +27,25 @@ HIGHLIGHTS = [  # event, result, tier (colour, see TIER)
 
 # About = who I am, what I work on, what I'm doing now. Results live with the projects and awards.
 ABOUT_HEADING = "Hey, I'm Natchapon."
-ABOUT = ("I'm a **Computer Science** student at **KMITL** who builds practical AI systems from data to deployment: "
-         "[[LLM & RAG pipelines]], [[computer vision]] and [[agentic workflows]] with human approval gates. "
-         "I work hands-on with **open-weight and foundation models**: fine-tuning, quantizing, serving them "
-         "locally and benchmarking them against API models, then getting them out of the notebook and into a "
-         "product people can actually use.")
-PILLARS = [  # what I work on: title, description, color
-    ("Open-Weight Models", "Foundation LLMs and VLMs: pre- and post-training, LoRA / QLoRA, quantization and "
+ABOUT = ("I'm a **Computer Science** student at **KMITL** who builds **end-to-end AI solutions**, from data and "
+         "models to the API, the interface and deployment. My work spans [[machine learning]], [[computer vision]] "
+         "and [[agentic AI]], and along the way I've worked with many [[foundation and open-weight models]], "
+         "fine-tuning and running them locally when a project needs it.")
+PILLARS = [  # what I work on: title, description, color (2 x 2 on desktop)
+    ("LLMs & Open-Weight Models", "Many foundation LLMs and VLMs: LoRA / QLoRA fine-tuning, quantization and "
      "local serving with vLLM, Ollama and MLX", CYAN),
-    ("RAG & Agents", "Hybrid retrieval with rerankers, multi-agent workflows, MCP tools and human approval gates",
-     EMERALD),
-    ("Computer Vision", "Detection, segmentation, depth and medical imaging, from YOLO to VLMs", VIOLET),
+    ("Machine Learning", "Tabular ML and time-series forecasting: data cleaning, feature engineering, evaluation "
+     "and tuning with XGBoost, LightGBM, CatBoost and AutoGluon", AMBER),
+    ("Agentic AI & RAG", "Hybrid retrieval with rerankers, multi-agent workflows, MCP tools and human approval "
+     "gates", EMERALD),
+    ("Computer Vision", "Detection, segmentation, depth estimation and medical imaging, from YOLO to VLMs", VIOLET),
 ]
 NOW = [
     "**B.Sc. Computer Science**, King Mongkut's Institute of Technology Ladkrabang (2025 – 2029)",
-    "Currently building **agentic AI systems** with open-weight and API models: flood intelligence, "
-    "factory digital twins and walking assistants",
-    "Competing in **AI Thailand Hackathon 2026** at Chulalongkorn University as a Top 30 finalist",
-    "Ask me about **RAG**, **fine-tuning open-weight models**, **multi-agent systems** or **Kaggle**",
+    "Currently building AI for **flood response**, **smart factories** and **safer walking routes** with my "
+    "hackathon teams",
+    "Often at **tech talks, company visits and enterprise meetups**, learning how AI is used in real organisations",
+    "Ask me about **machine learning**, **RAG & agents**, **open-weight models** or **Kaggle**",
 ]
 
 EXPERIENCE = [  # logo (icon name, or "#AB" for a monogram), role, organisation, dates, details
@@ -64,9 +65,8 @@ EXPERIENCE = [  # logo (icon name, or "#AB" for a monogram), role, organisation,
         "Taught them to add computer vision and machine learning to their robots",
     ]),
 ]
-TRAINING = "LLM continued pre-training & fine-tuning bootcamp · NECTEC"
 
-TIER = {"place": AMBER, "final": CYAN, "select": VIOLET}
+TIER = {"place": AMBER, "final": CYAN, "select": VIOLET, "joined": MUTED}
 AWARDS = [
     ("AI & DATA HACKATHONS", [  # tier, event, result, organiser
         ("place", "Microsoft AI Engineering Skills & Hackathon for Employment 2026",
@@ -75,19 +75,22 @@ AWARDS = [
         ("final", "AI Thailand Hackathon 2026", "Top 30 Finalist · in progress", "Chulalongkorn University"),
         ("select", "OpenAI × Sea Hackathon 2026", "Selected · 40 teams", "Sea (Thailand) × OpenAI · Shopee"),
         ("select", "Cyber Warrior Hackathon", "Selected · 40 teams", "KMUTT"),
+        ("joined", "U-Hackathon 2026 · AI Track", "Participated · built U-Guard", "FLOW Summit Bangkok"),
+        ("joined", "KBTG × Samsung Hackathon", "Participated", "KBTG × Samsung"),
+        ("joined", "Yes Talent Gen AI Hackathon 2025", "Participated", "Mitr Phol Group"),
     ]),
     ("ML CHALLENGES", [
         ("final", "RSNA Knee Abnormality Detection AI Challenge 2026", "Rank 880 of 6,629",
          "Kaggle · 2.5D ConvNeXt-T, 0.873 OOF macro AUC"),
         ("place", "FahMai RAG Challenge", "Private score 0.90", "Super AI Engineer Season 6 · Hybrid RAG"),
+        ("joined", "MP Election Document OCR Challenge 2026", "Participated", "Super AI Engineer Season 6 · Typhoon OCR"),
+        ("joined", "AI Thailand Benchmark 2026", "Participated", ""),
     ]),
     ("ROBOTICS & SPACE", [
         ("place", "CARC Drone Competition 2025", "4th Place", "GAMMACO"),
         ("final", "4th Kibo Robot Programming Challenge 2024", "19th Place", "JAXA"),
     ]),
 ]
-ALSO = ("KBTG × Samsung Hackathon  ·  Yes Talent Gen AI Hackathon 2025 (Mitr Phol)  ·  "
-        "U-Hackathon 2026, AI Track (FLOW Summit)  ·  AI Thailand Benchmark 2026")
 ORGS = ["microsoft", "bdi", "aws", "openai", "shopee", "kaggle"]
 
 # Projects = things I built and shipped. Challenge entries (Kaggle, FahMai) are under Awards instead.
@@ -111,39 +114,6 @@ PROJECTS = [  # repo, title, event tag, description, stack, ring fill, ring valu
 ]
 MORE_LINKS = [("aegis-one-smart-helmet", "Aegis-One Helmet"), ("rsna-knee-solo", "Knee MRI (Kaggle)"),
               ("Super-AI-EngineerSS6", "Super AI SS6")]
-
-# Models I have used hands-on (from the CV and the projects above). logo: icon name or None.
-MODEL_USE = ["Continued pre-training", "Post-training", "LoRA / QLoRA fine-tuning", "Quantization",
-             "Local serving · vLLM, Ollama, MLX", "Zero-shot evaluation", "RAG & tool use"]
-MODEL_GROUPS = [  # group, [(logo, model, what I used it for, "open" | "api")]
-    ("Language", [
-        (None, "ThaiLLM 30B", "fine-tuned + quantized", "open"),
-        ("qwen", "Qwen", "agent orchestrator", "open"),
-        (None, "OpenThaiGPT", "Thai RAG", "open"),
-        ("openai", "GPT", "agent roles + voice", "api"),
-    ]),
-    ("Vision & VLM", [
-        ("gemma", "Gemma 4 E4B", "VLM", "open"),
-        ("qwen", "Qwen3.5-4B", "VLM", "open"),
-        ("gemini", "Gemini 2.5 Flash", "VLM", "api"),
-        ("meta", "SAM 3", "segmentation", "open"),
-        ("bytedance", "Depth Anything V2", "depth", "open"),
-        ("ultralytics", "YOLOE · YOLO11 · YOLO26", "detection", "open"),
-        ("meta", "ConvNeXt-T", "medical imaging", "open"),
-    ]),
-    ("RAG · OCR · Voice", [
-        ("baai", "bge-m3", "embeddings", "open"),
-        ("baai", "bge-reranker-v2-m3", "reranking", "open"),
-        (None, "Typhoon OCR", "document OCR", "open"),
-        ("elevenlabs", "ElevenLabs", "TTS", "api"),
-    ]),
-]
-BENCH = ("ZERO-SHOT FLOOD DEPTH FROM PHOTOS · MAE (CM), LOWER IS BETTER",
-         "10 Thai flood photos checked against readings from 248 water-level stations · Floodtir. "
-         "FAHRPF = YOLOE-26s + SAM3 + Depth Anything V2-Small, about 78% fewer parameters than the 4B models.",
-         [("Gemma 4 E4B", 10.37, "open", "4B"), ("Gemini 2.5 Flash", 15.53, "api", "API"),
-          ("FAHRPF pipeline", 16.01, "pipe", "0.89B"), ("Qwen3.5-4B", 19.97, "open", "4B")])
-KIND = {"open": EMERALD, "api": VIOLET, "pipe": CYAN}
 
 STACK = [  # icon names from scripts/src/icons, or "#Text" for a tool without a logo
     ("Languages", ["python", "javascript", "typescript", "html5", "css3", "cplusplus", "sql"]),
@@ -223,7 +193,7 @@ def wrap(s, size, width):
     lines, cur, cw = [], [], 0.0
     for w, st, sp in tokens(s):
         ww, gap = tw(w, size, st != "n"), (tw(" ", size) if sp and cur else 0)
-        if cur and cw + gap + ww > width:
+        if cur and sp and cw + gap + ww > width:     # break only at spaces: punctuation stays with its word
             lines.append(cur)
             cur, cw, gap = [], 0.0, 0
         cur.append((w, st, sp and bool(cur)))
@@ -422,7 +392,7 @@ def about(m):
 
     # what I work on: three pillars
     y += 44
-    cols, gap, pad = (3 if desk else 1), 16, 22
+    cols, gap, pad = (2 if desk else 1), 16, 22
     pw = (TW - gap * (cols - 1)) / cols
     tiles = []
     for i, (title, desc, color) in enumerate(PILLARS):
@@ -509,111 +479,11 @@ def experience(m):
         rail += (f'<circle cx="{lx}" cy="{d:.0f}" r="8" fill="#0b1224" stroke="{CYAN if i == 0 else VIOLET}" stroke-width="3"/>'
                  + (f'<circle class="pulse" cx="{lx}" cy="{d:.0f}" r="3.5" fill="{CYAN}"/>' if i == 0 else ""))
     b.insert(1, rail)
-    # training footer
-    y -= 30
-    b.append(f'<line x1="{X0}" y1="{y - 28}" x2="{W - X0}" y2="{y - 28}" stroke="#fff" stroke-opacity=".07"/>'
-             f'<text x="{X0}" y="{y + 6}" font-family="{MONO}" font-size="{m.eb - 1}" font-weight="700" letter-spacing="2.2" '
-             f'fill="{DIM}">ALSO TRAINED</text>')
-    svg, y = para(TRAINING, X0 + (190 if desk else 0), y + (6 if desk else 40), m.small, m.slh, W - 2 * X0, TEXT)
-    b.append(svg)
-    return panel(W, round(y + 40), "".join(b), "Experience", aurora=((0.9, 0.1), (0.05, 0.9)))
+    last = y - 56 - m.slh - 6                 # baseline of the last detail line
+    return panel(W, round(last + 46), "".join(b), "Experience", aurora=((0.9, 0.1), (0.05, 0.9)))
 
 
 AW = {True: (22, 17), False: (25, 20)}   # award title / tag sizes for desktop, phone
-
-
-def models(m):
-    """Open-weight and foundation models used hands-on: what I do with them, the models, and a real benchmark."""
-    W, X0, desk = m.W, m.X0, m is DESKTOP
-    hd, hy = header(m, "04", "MODEL_ZOO", "Open-Weight & Foundation Models" if desk else "Foundation Models", "")
-    b = [hd]
-    # legend: green = open weights, violet = API
-    lx, ly = (W - X0, m.top) if desk else (X0, hy + 40)
-    for kind, label in ((("api", "API") , ("open", "open-weight")) if desk else (("open", "open-weight"), ("api", "API"))):
-        w = mw(label, m.eb - 1) + 22
-        if desk:
-            lx -= w
-        b.append(f'<circle cx="{lx + 6}" cy="{ly - 5}" r="6" fill="{KIND[kind]}"/>'
-                 f'<text x="{lx + 18}" y="{ly}" font-family="{MONO}" font-size="{m.eb - 1}" fill="{TEXT}">{label}</text>')
-        lx = lx - 18 if desk else lx + w + 18
-    y = hy + (52 if desk else 96)
-
-    # what I do with them
-    b.append(f'<text x="{X0}" y="{y}" font-family="{MONO}" font-size="{m.eb - 1}" font-weight="700" letter-spacing="2.2" '
-             f'fill="{CYAN}">HOW I WORK WITH THEM</text>')
-    y += 22
-    ch, fs = (40, 16) if desk else (46, 19)
-    x = X0
-    for t in MODEL_USE:
-        w = tw(t, fs) + 34
-        if x + w > W - X0:
-            x, y = X0, y + ch + 10
-        b.append(f'<rect x="{x:.0f}" y="{y}" width="{w:.0f}" height="{ch}" rx="{ch / 2}" fill="{CYAN}" fill-opacity=".08" '
-                 f'stroke="{CYAN}" stroke-opacity=".35"/><text x="{x + 17:.0f}" y="{y + ch / 2 + fs * 0.36:.0f}" '
-                 f'font-family="{FONT}" font-size="{fs}" font-weight="600" fill="{INK}">{esc(t)}</text>')
-        x += w + 10
-    y += ch + 44
-
-    # the models, grouped like the tech stack
-    ph, isz, gap, ns, gs = (50, 26, 10, 17, 13.5) if desk else (56, 30, 10, 20, 16)
-    sx = X0 + LABEL_COL if desk else X0
-    for label, items in MODEL_GROUPS:
-        if desk:
-            b.append(f'<text x="{X0}" y="{y + ph / 2 + 6:.0f}" font-family="{MONO}" font-size="{m.eb}" font-weight="700" '
-                     f'letter-spacing="2.2" fill="{TEXT}">{esc(label.upper())}</text>')
-        else:
-            b.append(f'<text x="{X0}" y="{y + 14}" font-family="{MONO}" font-size="{m.eb}" font-weight="700" '
-                     f'letter-spacing="2.2" fill="{CYAN}">{esc(label.upper())}</text>')
-            y += 34
-        x = sx
-        for logo, name, use, kind in items:
-            lw = (isz + 10) if logo else 0
-            w = 16 + lw + tw(name, ns, True) + 10 + mw(use, gs) + 16 + 12 + 16
-            if x + w > W - X0:
-                x, y = sx, y + ph + gap
-            b.append(f'<rect x="{x:.0f}" y="{y}" width="{w:.0f}" height="{ph}" rx="{ph / 2}" fill="{TILE}" fill-opacity=".85" '
-                     f'stroke="{KIND[kind]}" stroke-opacity=".35"/>')
-            if logo:
-                b.append(icon(logo, x + 16, y + (ph - isz) / 2, isz))
-            b.append(f'<text x="{x + 16 + lw:.0f}" y="{y + ph / 2 + ns * 0.36:.0f}" font-family="{FONT}" font-size="{ns}" '
-                     f'font-weight="700" fill="{INK}">{esc(name)}<tspan dx="10" font-family="{MONO}" font-size="{gs}" '
-                     f'font-weight="400" fill="{MUTED}">{esc(use)}</tspan></text>'
-                     f'<circle cx="{x + w - 20:.0f}" cy="{y + ph / 2}" r="5" fill="{KIND[kind]}"/>')
-            x += w + gap
-        y += ph + (28 if desk else 40)
-        b.append(f'<line x1="{X0}" y1="{y - 14}" x2="{W - X0}" y2="{y - 14}" stroke="#fff" stroke-opacity=".05"/>')
-    y += 22
-
-    # benchmark from Floodtir: real numbers comparing open-weight and API models
-    title, note, rows = BENCH
-    tsvg, y = para(f"**{title}**", X0, y, m.eb - 1, m.eb + 8, W - 2 * X0, CYAN)
-    b.append(tsvg.replace(f'fill="{INK}" font-weight="700"', 'font-weight="700"').replace(
-        f'font-family="{FONT}"', f'font-family="{MONO}" letter-spacing="1.6"'))
-    y += 34 if desk else 30
-    bh, mx = (22, 22.0) if desk else (20, 22.0)
-    nx = X0
-    bx = X0 + 430 if desk else X0
-    bw = (W - X0 - 120) - bx
-    for name, mae, kind, size in rows:
-        c = KIND[kind]
-        if not desk:
-            b.append(f'<text x="{X0}" y="{y}" font-family="{FONT}" font-size="{m.small}" font-weight="600" fill="{INK}">'
-                     f'{esc(name)}<tspan dx="10" font-family="{MONO}" font-size="{m.small - 4}" fill="{DIM}">{size}</tspan></text>')
-            y += 14
-            top = y
-        else:
-            top = y - bh + 5
-            b.append(f'<text x="{nx}" y="{y}" font-family="{FONT}" font-size="{m.small}" font-weight="600" fill="{INK}">'
-                     f'{esc(name)}<tspan dx="10" font-family="{MONO}" font-size="{m.small - 4}" fill="{DIM}">{size}</tspan></text>')
-        w = bw * mae / mx
-        b.append(f'<rect x="{bx}" y="{top:.0f}" width="{bw:.0f}" height="{bh}" rx="{bh / 2}" fill="#fff" fill-opacity=".05"/>'
-                 f'<rect x="{bx}" y="{top:.0f}" width="{w:.0f}" height="{bh}" rx="{bh / 2}" fill="{c}" fill-opacity=".85"/>'
-                 f'<text x="{bx + w + 12:.0f}" y="{top + bh / 2 + m.small * 0.36:.0f}" font-family="{FONT}" '
-                 f'font-size="{m.small}" font-weight="700" fill="{c}">{mae:.2f}</text>')
-        y = top + bh + (30 if desk else 40)
-    nsvg, y = para(note, X0, y + 4, m.small - 1.5, m.slh, W - 2 * X0, MUTED)
-    b.append(nsvg)
-    return panel(W, round(y + 40), "".join(b), "Open-weight and foundation models", aurora=((0.1, 0.9), (0.9, 0.1)))
 
 
 def award_item(x, y, w, tier, event, result, org, m, desk):
@@ -629,8 +499,9 @@ def award_item(x, y, w, tier, event, result, org, m, desk):
            f'stroke="{c}" stroke-opacity=".5"/><text x="{x + 33}" y="{mid:.0f}" font-family="{FONT}" font-size="{ss}" '
            f'font-weight="700" fill="{c}">{esc(result)}</text>')
     ox = x + 20 + pw + 14
-    if ox + tw(org, ss) <= x + w:
-        out += f'<text x="{ox:.0f}" y="{mid:.0f}" font-family="{FONT}" font-size="{ss}" fill="{MUTED}">{esc(org)}</text>'
+    if not org or ox + tw(org, ss) <= x + w:
+        out += (f'<text x="{ox:.0f}" y="{mid:.0f}" font-family="{FONT}" font-size="{ss}" fill="{MUTED}">{esc(org)}</text>'
+                if org else "")
         end = py + ph
     else:
         osvg, oy = para(org, x + 20, py + ph + ss + 10, ss, ss + 8, w - 20, MUTED)
@@ -650,7 +521,7 @@ def group_label(x, y, text, m):
 def awards(m):
     W, X0, desk = m.W, m.X0, m is DESKTOP
     TW = W - 2 * X0
-    hd, hy = header(m, "05", "TRACK_RECORD", "Awards & Competitions", "")
+    hd, hy = header(m, "04", "TRACK_RECORD", "Awards & Competitions", "")
     b = [hd]
     s, gap = (34, 16) if desk else (36, 18)
     if desk:
@@ -682,20 +553,18 @@ def awards(m):
         y = max(e1, e2)
     else:
         y = column(X0, TW, AWARDS, y0)
+    # colour legend under the columns
     b.append(f'<line x1="{X0}" y1="{y - 24}" x2="{W - X0}" y2="{y - 24}" stroke="#fff" stroke-opacity=".07"/>')
-    b.append(f'<text x="{X0}" y="{y + 10}" font-family="{MONO}" font-size="{m.eb - 1}" font-weight="700" letter-spacing="2.2" '
-             f'fill="{DIM}">ALSO COMPETED</text>')
-    # colour legend: shares the ALSO COMPETED row on desktop, gets its own row on phones
-    lgx, ly = W - X0, (y if desk else y + 42)
-    for tier, label in reversed((("place", "placed"), ("final", "finalist / ranked"), ("select", "selected"))):
-        lgx -= mw(label, m.eb - 2) + 22
-        b.append(f'<circle cx="{lgx + 5}" cy="{ly + 5}" r="5" fill="{TIER[tier]}"/>'
-                 f'<text x="{lgx + 16}" y="{ly + 10}" font-family="{MONO}" font-size="{m.eb - 2}" fill="{MUTED}">{label}</text>')
-        lgx -= 14
-    y = ly
-    svg, y = para(ALSO, X0, y + 44, m.small, m.slh, TW, MUTED)
-    b.append(svg)
-    return panel(W, round(y + 44), "".join(b), "Awards and competitions", aurora=((0.9, 0.05), (0.1, 0.95)))
+    lgx, ly = X0, y + 10
+    for tier, label in (("place", "placed"), ("final", "finalist / ranked"), ("select", "selected"),
+                        ("joined", "participated")):
+        w = mw(label, m.eb - 1) + 22
+        if lgx + w > W - X0:
+            lgx, ly = X0, ly + 34
+        b.append(f'<circle cx="{lgx + 5}" cy="{ly - 5}" r="5" fill="{TIER[tier]}"/>'
+                 f'<text x="{lgx + 16}" y="{ly}" font-family="{MONO}" font-size="{m.eb - 1}" fill="{MUTED}">{label}</text>')
+        lgx += w + 18
+    return panel(W, round(ly + 40), "".join(b), "Awards and competitions", aurora=((0.9, 0.05), (0.1, 0.95)))
 
 
 def ring(cx, cy, r, frac, value, label, color, vs, ls):
@@ -756,7 +625,7 @@ def projects(m):
 def stack(m):
     """Each tool is a pill with its logo (when there is one) and its name, grouped in labelled rows."""
     W, X0, desk = m.W, m.X0, m is DESKTOP
-    hd, hy = header(m, "07", "TECH_STACK", "What I Build With", "~/stack --verbose")
+    hd, hy = header(m, "06", "TECH_STACK", "What I Build With", "~/stack --verbose")
     b = [hd]
     ph, isz, gap, fs = (46, 24, 10, 16.5) if desk else (52, 28, 10, 19)
     sx = X0 + LABEL_COL if desk else X0
@@ -824,11 +693,7 @@ def readme():
     about_alt = (f"{ABOUT_HEADING} {plain(ABOUT)} I work on: " + "; ".join(f"{t} – {d}" for t, d, _ in PILLARS)
                  + ". Right now: " + "; ".join(plain(n) for n in NOW))
     exp_alt = "Experience: " + "; ".join(f"{r}, {o} ({d}): " + " ".join(plain(x) for x in xs)
-                                         for _, r, o, d, xs in EXPERIENCE) + f". Also trained: {TRAINING}"
-    models_alt = ("Open-weight and foundation models I work with. How: " + ", ".join(MODEL_USE) + ". Models: "
-                  + "; ".join(f"{n} ({u}, {'open-weight' if k == 'open' else 'API'})" for _, its in MODEL_GROUPS
-                              for _, n, u, k in its)
-                  + f". {BENCH[0].capitalize()}: " + ", ".join(f"{n} {v} cm" for n, v, _, _ in BENCH[2]) + f". {BENCH[1]}")
+                                         for _, r, o, d, xs in EXPERIENCE)
     awards_alt = "Awards and competitions: " + "; ".join(f"{e}: {r} ({o})" for _, items in AWARDS for _, e, r, o in items)
     proj_alt = "Featured projects: " + "; ".join(f"{p[1]} ({p[2]}): {p[3].rstrip('.')}" for p in PROJECTS)
     stack_alt = "Tech stack. " + "; ".join(f"{l}: " + ", ".join(NAMES.get(i, i.lstrip("#")) for i in its)
@@ -846,7 +711,6 @@ def readme():
         + pic("experience", exp_alt)
         + pic("projects", proj_alt)
         + f'<p align="center">{links}</p>\n\n'
-        + pic("models", models_alt)
         + pic("awards", awards_alt)
         + pic("activity", "GitHub activity: contributions over the last year, repositories, stars and languages, refreshed every 6 hours",
               src=f"{RAW}/output/activity.svg", msrc=f"{RAW}/output/activity-m.svg")
@@ -856,7 +720,7 @@ def readme():
 
 def main():
     cards = {"banner": banner, "wordmark": wordmark, "about": about, "experience": experience, "projects": projects,
-             "models": models, "awards": awards, "stack": stack}
+             "awards": awards, "stack": stack}
     for m, d in ((DESKTOP, "assets"), (MOBILE, "assets/m")):
         (REPO / d).mkdir(parents=True, exist_ok=True)
         for name, fn in cards.items():
@@ -865,13 +729,11 @@ def main():
         (REPO / "assets" / f"contact-{f}.svg").write_text(contact(ic, label, handle))
     (REPO / "README.md").write_text(readme())
     D = DESKTOP
-    for label, _ in MODEL_GROUPS + STACK:
+    for label, _ in STACK:
         assert mw(label.upper(), D.eb, 2.2) < LABEL_COL - 12, f"row label too long: {label}"
-    pw = (D.W - 2 * D.X0 - 32) / 3
+    pw = (D.W - 2 * D.X0 - 16) / 2
     for title, _, _ in PILLARS:
         assert tw(title, D.body + 1, True) < pw - 44, f"pillar title too long: {title}"
-    for n, _, _, size in BENCH[2]:
-        assert tw(n, D.small, True) + 10 + mw(size, D.small - 4) < 420, f"benchmark name too long: {n}"
     for p in sorted((REPO / "assets").rglob("*.svg")):
         assert p.read_text().count("<svg") >= 1 and "None" not in p.read_text(), p
         print(f"{p.relative_to(REPO)}  {p.stat().st_size // 1024} KB")

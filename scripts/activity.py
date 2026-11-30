@@ -69,7 +69,7 @@ def ago(iso, now):
 def card(m, cells, total, st, now):
     W, X0, desk = m.W, m.X0, m is DESKTOP
     TW = W - 2 * X0
-    hd, hy = header(m, "06", "LIVE_SIGNAL", "GitHub Activity", f"updated {now:%d %b %Y · %H:%M} ICT")
+    hd, hy = header(m, "05", "LIVE_SIGNAL", "GitHub Activity", f"updated {now:%d %b %Y · %H:%M} ICT")
     b = [hd]
     tiles = [("CONTRIBUTIONS", total, "in the last year", CYAN, total / 600),
              ("REPOSITORIES", st["repos"], "public", VIOLET, st["repos"] / 30),
