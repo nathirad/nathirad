@@ -18,8 +18,8 @@ TILE = "#0f172a"
 
 # Desktop cards are 1200 wide (shown at ~850px). Phone cards are 640 wide (shown at ~360px),
 # so their type is larger relative to the canvas.
-DESKTOP = SimpleNamespace(name="desktop", W=1200, X0=64, eb=15, h=44, body=20, lh=31, small=17, slh=26, top=66)
-MOBILE = SimpleNamespace(name="mobile", W=640, X0=36, eb=17, h=40, body=24, lh=36, small=20, slh=29, top=62)
+DESKTOP = SimpleNamespace(name="desktop", W=1200, X0=64, eb=16, h=48, body=22, lh=34, small=18.5, slh=28, top=68)
+MOBILE = SimpleNamespace(name="mobile", W=640, X0=36, eb=18, h=42, body=25, lh=37, small=21, slh=30, top=64)
 
 
 def esc(t):

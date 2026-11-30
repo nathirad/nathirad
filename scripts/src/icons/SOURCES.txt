@@ -50,3 +50,6 @@ shopee: si-shopee
 linkedin: dv-linkedin
 instagram: si-instagram
 gmail: si-gmail
+gitlab: dv-gitlab
+bdi: official mark from bdi.or.th, background removed and navy recoloured for the dark theme
+sql: generic database glyph drawn for this repo
