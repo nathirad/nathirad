@@ -32,8 +32,8 @@ ABOUT = ("I'm a **Computer Science** student at **KMITL** who builds **end-to-en
          "and [[agentic AI]], and along the way I've worked with many [[foundation and open-weight models]], from "
          "LLMs and VLMs to TTS and ASR, fine-tuning and running them locally when a project needs it.")
 PILLARS = [  # what I work on: title, description, color (2 x 2 on desktop)
-    ("Foundation & Open-Weight Models", "LLMs, VLMs, TTS and ASR. Hands-on SFT with LoRA / QLoRA, continued "
-     "pre-training (NECTEC LLM course), quantization and local serving with vLLM, Ollama and MLX", CYAN),
+    ("Foundation & Open-Weight Models", "LLMs, VLMs, TTS and ASR. SFT with LoRA / QLoRA in projects, continued "
+     "pre-training through the NECTEC LLM course, quantization and local serving with vLLM, Ollama and MLX", CYAN),
     ("Machine Learning", "Tabular ML and time-series forecasting: data cleaning, feature engineering, evaluation "
      "and tuning with XGBoost, LightGBM, CatBoost and AutoGluon", AMBER),
     ("Agentic AI & RAG", "Hybrid retrieval with rerankers, multi-agent workflows, MCP tools, guardrails and "
